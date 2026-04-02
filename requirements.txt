@@ -1,0 +1,6 @@
+streamlit
+PyPDF2
+scikit-learn
+pandas
+numpy
+docx2txt
